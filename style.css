@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root 
+{
+    font-size: 15px;
+    
+    --Gold_500: hsl(31, 77%, 52%);
+    --Cyan_800: hsl(184, 100%, 22%);
+    --Green_950: hsl(179, 100%, 13%);
+    --Gray_100: hsl(0, 0%, 95%);
+    --Transparent_white:hsla(0, 0%, 100%, 0.75);
+
+}
+h1, h2, h3, h4, h5, h6 
+{
+    font-family: "Big Shoulders", sans-serif;
+    color:var(--Gray_100);
+}
+p , button
+{
+    font-family: "Lexend Deca", sans-serif;
+    color:var(--Transparent_white);
+}
+.Sedans 
+{
+    background-color: var(--Gold_500);
+}
+.suvs
+{
+    background-color: var(--Cyan_800);
+}
+.luxury
+{
+    background-color: var(--Green_950);
+}
+.Sedans button
+{
+    color: var(--Gold_500);
+}
+.suvs button
+{
+    color: var(--Cyan_800);
+}
+.luxury button
+{
+    color: var(--Green_950);
+}
+.reg_button:hover 
+{
+    cursor: pointer;
+    transition: 0.2s ease;
+    color: var(--Transparent_white);
+    border-color: var(--Transparent_white);
+}
+.Sedans button:hover 
+{
+    background-color: var(--Gold_500);
+}
+.suvs button:hover
+{
+    background-color: var(--Cyan_800);
+}
+.luxury button:hover
+{
+    background-color: var(--Green_950);
+}
+
+
+
+.container
+{
+    display: flex;
+    justify-content: center;
+    
+    margin:8rem;
+    border-radius: 2rem;
+    
+    
+}
+.box
+{
+    width:20rem;
+    padding: 4rem 2rem;
+}
+.box img
+{
+    margin:1.5rem 0rem;
+}
+.box h3 
+{
+    font-size: 2rem;
+    margin-bottom:0.7rem;
+}
+.box p 
+{
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom:4.5rem;
+}
+.reg_button
+{
+    width:10rem;
+    height: 3rem;
+    border-radius: 2rem;
+    border-style: none;
+    border:2px solid var(--Transparent_white);
+}
+.luxury button
+{
+    margin-top: 1.6rem;
+}
+.box:first-child
+{
+    border-top-left-radius: 1.5rem;
+    border-bottom-left-radius: 1.5rem;
+} 
+.box:last-child
+{
+    border-top-right-radius: 1.5rem;
+    border-bottom-right-radius: 1.5rem;
+}
+
+@media (max-width:440px)
+{
+    .container
+    {
+        flex-direction: column;
+        margin: 2rem;
+
+    }
+    .box
+    {
+        width: 100%;
+    }
+    .box:first-child
+    {
+        border-top-left-radius: 1.5rem;
+        border-top-right-radius: 1.5rem;
+        border-bottom-left-radius: 0rem;
+    }
+    .box:last-child
+    {
+        border-bottom-right-radius: 1.5rem;
+        border-bottom-left-radius: 1.5rem;
+        border-top-right-radius: 0rem;
+    }
+
+}
